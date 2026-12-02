@@ -15,6 +15,9 @@ a,
 a:hover {
     text-decoration: none;
 }
+.container{
+    max-width:1300px;
+}
 
 /* all common css end */
 /* header start */
@@ -24,8 +27,11 @@ a:hover {
 
 .navimg select{
     border-radius: 50px;
-   
+  
 }
+
+
+
  
 .nav-item select {
     border: none;
@@ -47,6 +53,10 @@ a:hover {
 }
 /* header end */
 /* banner part star */
+.bannerdots img{
+ margin-left: 50%;
+ margin-top: 20px;
+}
 .bannerimg{
     background-image:url(../images/BG.png);
     background-size: cover;
@@ -225,4 +235,379 @@ margin: 0 auto;
     display: flex;
     justify-content: space-between;
 }
+.protext h3{
+   font-size: 36px;
+    font-weight: 700;
+    color: #38A9FF;
+    margin-top: 8px;
+}
+.protext p{
+
+    font-weight: 700;
+    color:#072135;
+    margin-top: -10px;
+}
+.porttop h4{
+    color: #38A9FF;
+    font-size: 35px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 95px;
+    margin-bottom: 37px;
+}
+.proicon img{
+    margin-top: 20px;
+}
 /* property end */
+/* calcute staert */
+#calculetor{
+    margin: 150px 0px;
+}
+.calculatetext h5{
+  font-size: 32px;
+    font-weight: 700;
+    color: #072135;
+    width: 430px;
+    margin-bottom: 19px;
+    
+
+}
+.calculatetext p{
+    
+line-height: 25px;
+color: #666666;
+width: 558px;
+}
+.calbtn a{
+      font-size: 18px;
+    font-weight: 700;
+    color: #38A9FF;
+    padding: 10px 15px;
+    border: 1px solid #38A9FF;
+    border-radius: 6px;
+   
+}
+.calbtn {
+      margin-top: 35px;
+}
+.calculatetext{
+    padding: 70px 0px;
+}
+/* calcute end */
+/* deal start */
+.dealcard {
+    position: relative;
+}
+.dealcard .dealback {
+   position: absolute;
+  top: 200px;
+  left: -30px;
+}
+.dealcard{
+    position: relative;
+}
+.dealcard .dealarrow{
+   position: absolute;
+   top: 200px;
+   right: -30px;
+}
+.dealtop h4{
+    font-size: 35px;
+    font-weight: 700;
+  
+    margin-bottom: 37px;
+    text-align: center;
+    color: #072135;
+}
+.dealcard  img{
+    border-radius: 6px;
+   
+}
+.dealcard  h5{
+font-size: 18px;
+font-weight: 700;
+color: #072135;
+margin-left: 19px;
+margin-top: 31px;
+}
+.dealcard  h6{
+margin-left: 19px;
+margin-top: 8px;
+margin-bottom: 17px;
+color: #666666;
+}
+.dealcard  h4{
+margin-left: 10px;
+font-size: 26px;
+font-weight: 700;
+color: #38A9FF;
+margin-bottom: 30px;
+}
+.dealcar img:first-child{
+    margin-left: 57px;
+}
+.dealcar img:nth-child(2){
+    margin: 0px 27px;
+}
+.dealcard{
+    transition: 0.5s;
+    border: 1px solid #E5E5E5;
+    border-radius: 8px;
+    margin-bottom: 95px;
+}
+.dealcard:hover{
+   transform: translateY(-8px);
+}
+
+/* deal end */
+/* partner staart */
+.patnerttop h4{
+      font-size: 32px;
+    font-weight: 700;
+    color:#38A9FF;
+ 
+    margin-bottom: 19px;
+}
+.parth6 {
+    color:#072135;
+}
+.parth6 i{
+    color:#EECA00;
+}
+.parth6color {
+    color: #666666;
+}
+.partflex{
+    display: flex;
+}
+.partflex p i{
+
+    font-size: 6px;
+    margin-left: 20px;
+    margin-right: 5px;
+}
+.partflex p {
+
+   color: #333333;
+}
+.partimg img{
+    border-radius: 6px;
+    margin-top: 19px;
+    
+}
+.partimg img:nth-child(2){
+ margin-left: 20px;
+
+}
+.parttextbtm p{
+line-height: 22px;
+margin-top: 19px;
+color: #333333;
+}
+.partbtm{
+    position: relative;
+}
+.partbtm img{
+    margin-left: 80px;
+    margin-top: -50px;
+}
+.partbtn{
+    position: absolute;
+    top: 10px;
+
+    right: 25px;
+
+}
+.partbtn h5{
+    color: #ffffff;
+    width: 286px;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+.partbtn a{
+    color: #ffffff;
+ padding: 10px 15px;
+ border: 1px solid #ffffff;
+ border-radius: 6px;
+
+}
+
+/* partner end */
+/* agent star */
+#agent{
+    margin-top: 150px;
+    margin-bottom: 95px
+}
+.agenttop h4{
+    font-size: 35px;
+    font-weight: 700;
+    color: #38A9FF;
+    margin-bottom: 47px;
+    text-align: center;
+}
+.agentimg{
+text-align: center;
+
+}
+.agentimg img{
+
+/* margin-left: 50px; */
+}
+.agentimg h5{
+font-size: 22px;
+font-weight: 700;
+color: #072135;
+margin-top: 19px;
+margin-bottom: 9px;
+}
+.agentimg p{
+font-size: 16px;
+color: #666666;
+margin-bottom: 43px;
+}
+.agenticon i:first-child{
+    margin-left: 0px;
+}
+.agenticon i:nth-child(2){
+  margin: 0px 20px;
+}
+
+/* agent end */
+/* sell staert */
+#sell{
+    margin: 95px 0px;
+}
+.selltext h4{
+    font-size: 32px;
+    color: #072135;
+    font-weight: 700;
+    margin-top: 97px;
+}
+.selltext p{
+    font-size: 18px;
+    color: #072135;
+  
+}
+.sellbtn a{
+    color:#ffffff ;
+    padding: 11px 13px;
+    background-color: #38A9FF;
+    border-radius: 6px;
+  
+}
+.sellbtn {
+  margin-top: 45px;
+    margin-bottom: 97px;
+  
+}
+.sellimg img{
+margin: 27px 0px;
+}
+/* sell end */
+/* company start */
+.comtext h4{
+     font-size: 35px;
+  color: #38A9FF;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 33px;
+    
+}
+/* company end */
+/* footter start */
+#footer{
+background-color: #072135;
+margin-top: 95px;
+}
+.foottop h5{
+    font-size: 15px;
+    font-weight: 700;
+    color: #38A9FF;
+    margin-left: 35px;
+    margin-bottom: 25px;
+    margin-top: 53px;
+}
+.foottop ul li{
+    font-size: 15px;
+  margin: 3px 0px;
+   color: #ffffff;
+    
+}
+.foottop ul{
+   margin-bottom: 60px;
+    
+}
+.footmedium h5{
+    font-size: 15px;
+    font-weight: 700;
+    color: #38A9FF;
+    margin-left: 35px;
+    margin-bottom: 25px;
+    margin-top: 53px;
+}
+.footmedium ul li{
+    font-size: 15px;
+  margin: 3px 0px;
+      color: #ffffff;
+    
+}
+.footmedium ul{
+   margin-bottom: 60px;
+    
+}
+.foottwo h5{
+    font-size: 15px;
+    font-weight: 700;
+    color: #38A9FF;
+    margin-left: 35px;
+    margin-bottom: 25px;
+    margin-top: 53px;
+}
+.foottwo ul li{
+    font-size: 15px;
+  margin: 3px 0px;
+   color: #ffffff;
+    
+}
+.foottwo ul{
+   margin-bottom: 60px;
+    
+}
+.footbtm h5{
+    font-size: 15px;
+    font-weight: 700;
+    color: #38A9FF;
+    margin-left: 35px;
+    margin-bottom: 25px;
+    margin-top: 53px;
+}
+.footbtm ul li{
+    font-size: 15px;
+  margin: 3px 0px;
+     color: #ffffff;
+    
+}
+.footbtm ul{
+   margin-bottom: 60px;
+    
+}
+.footerdawonload{
+    text-align: center;
+    padding: 23px 0px;
+    background-color: #0C3452;
+    border-radius: 6px;
+    width: 900px;
+    margin: 0 auto;
+}
+.footerdawonload h4{
+    font-size: 35px;
+    font-weight: 700;
+    color: #ffffff;
+}
+.footerdawonload p{
+    font-size: 17px;
+   
+    color: #ffffff;
+}
+/* footter end */
