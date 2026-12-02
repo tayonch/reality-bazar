@@ -1,0 +1,228 @@
+/* all common css start */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+ul,
+ol {
+    list-style-type: none;
+}
+
+a,
+a:hover {
+    text-decoration: none;
+}
+
+/* all common css end */
+/* header start */
+
+
+
+
+.navimg select{
+    border-radius: 50px;
+   
+}
+ 
+.nav-item select {
+    border: none;
+
+}
+
+.nav-item{
+    margin-left: 20px;
+}
+.nevright{
+    display: flex;
+    gap: 10px;
+}
+.navbtn a{
+    background-color: #38A9FF;
+    border-radius: 10px;
+    color: #ffffff;
+    padding: 11px 10px;
+}
+/* header end */
+/* banner part star */
+.bannerimg{
+    background-image:url(../images/BG.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 570px;
+    border-radius: 10px;
+   
+}
+.bannertext h2{
+    width: 495px;
+    font-size: 52px;
+    font-weight: 700;
+    color: #072135;
+    margin-top: 101px;
+    margin-bottom: 26px;
+}
+.bannertext p{
+    width: 457px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #072135;
+   line-height: 32px;
+    margin-bottom: 62px;
+}
+
+
+.bannerbtm{
+    text-align: center;
+}
+.bannercation{
+  /* margin-left: 27px; */
+   
+}
+.bannericon{
+    margin-top: 37px;
+}
+.bannerbackground{
+    background-color: #ffffffcb;
+    padding: 24px 0px 24px 0px;
+   width: 1078px;
+   margin-left: 100px;
+   border-radius: 5px;
+}
+
+.bannericon label{
+    font-size: 18px;
+    
+}
+.bannericon  input{
+height: 10px;
+
+}
+.bannerbtm{
+    font-size: 18px;
+    color: #999999;
+}
+.bannerbtm:hover{
+ 
+    color:#333333;
+}
+.bannerbtn a{
+padding: 14px 25px ;
+background-color: #072135;
+color: #ffffff;
+border-radius: 5px;
+}
+.banerlocation select{
+    border: none;
+    font-size: 18px;
+}
+.bannerhome select{
+    border: none;
+    font-size: 18px;
+}
+/* banner part end */
+/* service start */
+.servicetop h4{
+    color: #38A9FF;
+    font-size: 35px;
+    font-weight: 700;
+    margin-top: 95px;
+    margin-bottom: 37px;
+    text-align: center;
+}
+.servicecard{
+    border: 5px solid #E5E5E5;
+    background-color: #E5E5E5;
+    border-radius: 12px;
+     transition: 0.5s;
+  
+}
+.servicecard:hover{
+ transform: translateY(-8px);
+
+}
+.servicetext{
+    margin-left: 18px;
+    
+}
+.servicetext img{
+  margin-top: 27px;
+  margin-bottom: 21px;
+
+}
+.servicetext h5{
+font-size: 18px;
+color: #333333;
+
+}
+.servicetext p{
+color: #666666;
+width: 258px;
+margin-top: 8px;
+margin-bottom: 27px;
+
+}
+/* service end */
+/* popup start */
+#popup{
+    margin-top: 32px;
+    margin-bottom: 107px;
+}
+.popcolor{
+    color: #38A9FF;
+}
+.popup h4{
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+     
+     
+}
+.popup {
+margin: 0 auto;
+    padding: 12px 0px;
+    width: 460px;
+    background-color: #072135;
+    border-radius: 4px;
+}
+/* popup end */
+/* best start */
+
+
+.besttext h5{
+    font-size: 32px;
+    font-weight: 700;
+    color: #072135;
+    width: 430px;
+    margin-bottom: 19px;
+}
+.besttext ul{
+    list-style-type: disc;
+   margin-left: -15px;
+}
+.besttext ul li{
+    color: #333333;
+    margin: 5px 0px ;
+}
+.bestbtn a{
+    font-size: 18px;
+    font-weight: 700;
+    color: #38A9FF;
+    padding: 10px 15px;
+    border: 1px solid #38A9FF;
+    border-radius: 6px;
+   
+}
+.bestbtn {
+ 
+    margin-top: 35px;
+}
+/* best end */
+/* property start */
+.protextflex{
+    display: flex;
+    justify-content: space-between;
+}
+/* property end */
