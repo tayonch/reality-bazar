@@ -110,6 +110,7 @@ a:hover {
 height: 10px;
 
 }
+
 .bannerbtm{
     font-size: 18px;
     color: #999999;
@@ -123,7 +124,9 @@ padding: 14px 25px ;
 background-color: #072135;
 color: #ffffff;
 border-radius: 5px;
+
 }
+
 .banerlocation select{
     border: none;
     font-size: 18px;
