@@ -1,15 +1,660 @@
 /* // Extra small devices (portrait phones, less than 576px) */
 @media (max-width: 575.98px) { 
     /* header section start */
+    nav{
+        margin: 8px 0px;
+    }
+.navimg select{
+    border-radius: 50px;
+    font-size: 12px;
+  
+}
+
+.navbar-toggler{
+    color: #38A9FF;
+}
+.navimg img{
+ width: 40%;
+}
+ 
+.nav-item  {
+  text-align: center;
+  
+  margin-top: 8px;
+
+}
+
+.nav-item{
+    margin-left: 0px;
+}
+.nevright img{
+   text-align: center;
+    
+}
+.nevright {
+    margin-left: 150px;
+    margin-bottom: 10px;
+}
+.navbtn a{
+    background-color: #38A9FF;
+    border-radius: 10px;
+    color: #ffffff;
+    padding: 7px 9px;
+    font-size: 14px;
+    display: inline-block;
+}
+ 
+    /* header section end */
+    /* banner section start */
+    .bannerdots img{
+ margin-left: 50%;
+ margin-top: 20px;
+}
+.bannerimg{
+    background-image:url(../images/BG.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 450px;
+    border-radius: 10px;
+   
+}
+.bannertext h2{
+    width:450px;
+    font-size: 43px;
+ 
+ 
+    margin-top: 40px;
+    margin-bottom: 13px;
+}
+.bannertext p{
+    width: 400px;
+    font-size: 18px;
+
+   line-height: 22px;
+    margin-bottom: 70px;
+}
+
+
+.bannercation{
+margin-left: 0px;
+   
+}
+.bannericon{
+    margin-top: 15px;
+   
+}
+.bannerbackground{
+    background-color: #ffffffcb;
+    padding: 10px 0px 12px 0px;
+   width: 460px;
+   margin-left: 0px;
+   border-radius: 5px;
+}
+
+.bannericon label{
+    font-size: 14px;
+    margin-left: 0px;
+    
+}
+.bannericon  input{
+height: 0px;
+
+}
+.bannerbtm{
+    font-size: 12px;
+    color: #999999;
+    
+}
+.bannerbtm:hover{
+ 
+    color:#333333;
+}
+.bannerbtn a{
+padding: 7px 18px ;
+background-color: #072135;
+color: #ffffff;
+border-radius: 5px;
+font-size: 12px;
+}
+.banerlocation select{
+    border: none;
+    font-size: 12px;
+}
+.bannerhome select{
+    border: none;
+    font-size: 12px;
+}
+.bannericon i{
+    font-size: 10px;
+}
+    /* banner section end */
+
+
+/* service start */
+.servicetop h4{
+    color: #38A9FF;
+    font-size: 26px;
+    font-weight: 700;
+    margin-top: 45px;
+    margin-bottom: 27px;
+    text-align: center;
+}
+.servicecard{
+margin-top: 10px;
+margin-bottom: 10px;
+  
+}
+.servicecard:hover{
+ transform: translateY(-8px);
+
+}
+.servicetext{
+    margin-left: 18px;
+    
+}
+.servicetext img{
+  margin-top: 27px;
+  margin-bottom: 21px;
+
+}
+.servicetext h5{
+font-size: 18px;
+color: #333333;
+
+}
+.servicetext p{
+color: #666666;
+width: 258px;
+margin-top: 8px;
+margin-bottom: 27px;
+
+}
+/* service end */
+/* popup start */
+#popup{
+    margin-top: 26px;
+    margin-bottom: 107px;
+}
+.popcolor{
+    color: #38A9FF;
+}
+.popup h4{
+    font-size: 15px;
+    font-weight: 700;
+    color: #ffffff;
+     
+     
+}
+.popup img{
+    font-size: 10px;
+}
+.popup {
+margin: 0 auto;
+    padding: 10px 0px;
+    width: 400px;
+    background-color: #072135;
+    border-radius: 4px;
+}
+/* popup end */
+/* best start */
+
+
+.besttext h5{
+    font-size: 26px;
+    font-weight: 700;
+    color: #072135;
+    width: 430px;
+    margin-bottom: 19px;
+}
+.besttext ul{
+    list-style-type: disc;
+   margin-left: -15px;
+}
+.besttext ul li{
+    color: #333333;
+    margin: 5px 0px ;
+    font-size: 14px;
+    width: 405px;
+}
+.bestbtn a{
+    font-size: 18px;
+    font-weight: 700;
+    color: #38A9FF;
+    padding: 10px 15px;
+    border: 1px solid #38A9FF;
+    border-radius: 6px;
+   
+}
+.bestbtn {
+ 
+    margin-top: 35px;
+}
+/* best end */
+
+.protextflex{
+    display: flex;
+    justify-content: space-between;
+}
+.protext h3{
+   font-size: 22px;
+    font-weight: 700;
+    color: #38A9FF;
+    margin-top: 14px;
+}
+.protext p{
+
+    font-weight: 700;
+    color:#072135;
+    margin-top: 20px;
+}
+.porttop h4{
+    color: #38A9FF;
+    font-size: 35px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 95px;
+    margin-bottom: 37px;
+}
+.proicon img{
+    margin-top: 10px;
+    margin-right: 40px;
+    width: 50%;
+    
+}
+.propertycard img{
+    width: 100%;
+}
+/* property end */
+#calculetor{
+    margin: 40px 0px;
+}
+.calculatetext h5{
+  font-size: 32px;
+    font-weight: 700;
+    color: #072135;
+    width: 430px;
+    margin-bottom: 12px;
     
 
+}
+.calculatetext p{
+    
+line-height: 22px;
+color: #666666;
+font-size: 14px;
+width: 450px;
+}
+.calbtn a{
+      font-size: 18px;
+    font-weight: 700;
+    color: #38A9FF;
+    padding: 10px 15px;
+    border: 1px solid #38A9FF;
+    border-radius: 6px;
+   
+}
+.calbtn {
+      margin-top: 25px;
+}
+.calculatetext{
+    padding: 50px 0px;
+}
+/* calcute end */
 
+/* deal start */
+.dealcard {
+    position: relative;
+}
+.dealcard .dealback {
+   position: absolute;
+  top: 200px;
+  left: -30px;
+}
+.dealcard{
+    position: relative;
+}
+.dealcard .dealarrow{
+   position: absolute;
+   top: 200px;
+   right: -30px;
+}
+.dealtop h4{
+    font-size: 35px;
+    font-weight: 700;
+  
+    margin-bottom: 60px;
+    text-align: center;
+    color: #072135;
+    margin-top: 90px;
+}
+.dealcard  img{
+    border-radius: 6px;
+   width: 100%;
+   
+}
+.dealcard  h5{
+font-size: 18px;
+font-weight: 700;
+color: #072135;
+margin-left: 19px;
+margin-top: 21px;
+}
+.dealcard  h6{
+margin-left: 19px;
+margin-top: 8px;
+margin-bottom: 12px;
+color: #666666;
+}
+.dealcard  h4{
+margin-left: 10px;
+font-size: 26px;
+font-weight: 700;
+color: #38A9FF;
+margin-bottom: 16px;
+}
+.dealcar img:first-child{
+    margin-left: 57px;
+}
+.dealcar img{
+  width: 10%;
+}
+.dealcar img:nth-child(2){
+    margin: 0px 27px;
+}
+.dealcard{
+    transition: 0.5s;
+    border: 1px solid #E5E5E5;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+.dealcard:hover{
+   transform: translateY(-8px);
+}
 
+/* deal end */
 
+/* partner staart */
+.patnerttop h4{
+      font-size: 32px;
+    font-weight: 700;
+    color:#38A9FF;
+ 
+    margin-bottom: px;
+    margin-top: 90px;
+}
+.partnertext{
+margin-bottom: 30px;
+}
+.parth6 {
+    color:#072135;
+}
+.parth6 i{
+    color:#EECA00;
+}
+.parth6color {
+    color: #666666;
+}
+.partflex{
+    display: flex;
+    margin-bottom: 02px;
+}
+.partflex p i{
 
+    font-size: 6px;
+    margin-left: 20px;
+    margin-right: 5px;
+}
+.partflex p {
 
+   color: #333333;
+}
+.partimg img{
+    border-radius: 6px;
+    margin-top: 1px;
+    width: 45%;
 
+    
+}
+.partimg img:nth-child(2){
+ margin-left: 20px;
 
+}
+.parttextbtm p{
+line-height: 22px;
+margin-top: 12px;
+color: #333333;
+width: 400px;
+}
+.partbtm{
+    position: relative;
+    margin-top: 80px;
+    
+}
+.partbtm img{
+    margin-left: 0px;
+    margin-top: -50px;
+    width: 100%;
+}
+.partbtn{
+    position: absolute;
+    top: 5px;
+
+    right: 100px;
+
+}
+.partbtn h5{
+    color: #ffffff;
+    width: 286px;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+.partbtn a{
+    color: #ffffff;
+ padding: 10px 15px;
+ border: 1px solid #ffffff;
+ border-radius: 6px;
+
+}
+
+/* partner end */
+/* agent star */
+#agent{
+    margin-top: 150px;
+    margin-bottom: 95px
+}
+.agenttop h4{
+    font-size: 35px;
+    font-weight: 700;
+    color: #38A9FF;
+    margin-bottom: 47px;
+    text-align: center;
+}
+.agentimg{
+text-align: center;
+margin-top: 0px;
+
+}
+.agentimg {
+
+/* margin-left: 50px; */
+margin-bottom: 40px;
+margin-top: 20px;
+}
+.agentimg h5{
+font-size: 22px;
+font-weight: 700;
+color: #072135;
+margin-top: 19px;
+margin-bottom: 5px;
+}
+.agentimg p{
+font-size: 16px;
+color: #666666;
+margin-bottom: 43px;
+}
+.agenticon i:first-child{
+    margin-left: 0px;
+}
+.agenticon i:nth-child(2){
+  margin: 0px 20px;
+}
+.agenticon{
+    margin-top: -30px;
+}
+/* agent end */
+/* sell staert */
+#sell{
+    margin: 0px 0px;
+}
+.selltext h4{
+    font-size: 32px;
+    color: #072135;
+    font-weight: 700;
+    margin-top: 30px;
+}
+.selltext p{
+    font-size: 18px;
+    color: #072135;
+    width: 300px;
+  
+}
+.sellbtn a{
+    color:#ffffff ;
+    padding: 11px 13px;
+    background-color: #38A9FF;
+    border-radius: 6px;
+  
+}
+.sellbtn {
+  margin-top: 25px;
+    margin-bottom: 97px;
+  
+}
+.sellimg img{
+margin: 20px 0px;
+
+margin-left: 50px;
+}
+/* sell end */
+/* company start */
+.comtext h4{
+     font-size: 35px;
+  color: #38A9FF;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 33px;
+    margin-top: 90px;
+    
+}
+/* company end */
+
+/* footter start */
+#footer{
+background-color: #072135;
+margin-top: 95px;
+}
+.foottop h5{
+    font-size: 15px;
+    font-weight: 700;
+    color: #38A9FF;
+    margin-left: 35px;
+    margin-bottom: 25px;
+    margin-top: 53px;
+}
+.foottop ul li{
+    font-size: 15px;
+  margin: 3px 0px;
+   color: #ffffff;
+    
+}
+.foottop ul{
+   margin-bottom: 60px;
+    
+}
+.footmedium h5{
+    font-size: 15px;
+    font-weight: 700;
+    color: #38A9FF;
+    margin-left: 35px;
+    margin-bottom: 20px;
+    margin-top: 53px;
+}
+.footmedium ul li{
+    font-size: 15px;
+  margin: 3px 0px;
+      color: #ffffff;
+    
+}
+.footmedium ul{
+   margin-bottom: 40px;
+    
+}
+.foottwo h5{
+    font-size: 15px;
+    font-weight: 700;
+    color: #38A9FF;
+    margin-left: 35px;
+    margin-bottom: 25px;
+    margin-top: 13px;
+}
+.foottwo ul li{
+    font-size: 15px;
+  margin: 3px 0px;
+   color: #ffffff;
+    
+}
+.foottwo ul{
+   margin-bottom: 60px;
+    
+}
+.footbtm h5{
+    font-size: 15px;
+    font-weight: 700;
+    color: #38A9FF;
+    margin-left: 35px;
+    margin-bottom: 25px;
+    margin-top: 13px;
+}
+.footbtm ul li{
+    font-size: 15px;
+  margin: 3px 0px;
+     color: #ffffff;
+    
+}
+.footbtm ul{
+   margin-bottom: 60px;
+    
+}
+.footerdawonload{
+    text-align: center;
+    padding: 18px 0px;
+    background-color: #0C3452;
+    border-radius: 6px;
+    width: 450px;
+    margin: 0px;
+}
+.footerdawonload h4{
+    font-size: 30px;
+    font-weight: 700;
+    color: #ffffff;
+}
+.footerdawonload p{
+    font-size: 14px;
+    width: 350px;
+    margin: 0 auto;
+   
+    color: #ffffff;
+}
+.footdawonloadimg img{
+    margin-top: 20px;
+    width: 25%;
+}
+.footmedium{
+
+}
+/* footter end */
  }
 
 /* // Small devices (landscape phones, less than 768px) */
